@@ -1,92 +1,42 @@
-<img src="https://raw.githubusercontent.com/MariusYvard/MariusYvard/main/assets/header.svg" alt="Marius Yvard — AI Engineer" width="100%"/>
-
-<div align="center">
-
 # Marius Yvard
 
-**AI & Agent Systems Engineer · Data Scientist · Freelance**
+**Développeur full-stack · Plateformes SaaS IA et systèmes agentiques**  
+Paris, France · [Marius Web](https://mariusweb.fr/) · [Portfolio](https://mariusweb.fr/parcours/) · [LinkedIn](https://www.linkedin.com/in/marius-yvard/)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/marius-yvard)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=googlechrome&logoColor=white)](https://mariusweb.fr/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:mariusyvard72@gmail.com)
-[![Paris Time](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FMariusYvard%2FMariusYvard%2Fmain%2Fdist%2Ftime.json&query=%24.time&label=%F0%9F%95%90%20Paris&color=0d1117&style=flat-square)](https://time.is/Paris)
+Je développe des interfaces, des API et des workflows IA. J’aime pouvoir suivre un résultat de bout en bout : comprendre d’où viennent les données, tester ce qui se passe en cas d’erreur et permettre à l’utilisateur de reprendre son travail.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=500&color=58A6FF&center=true&vCenter=true&width=700&lines=AI+%26+Agent+Systems+Engineer;Data+pipelines+%C2%B7+LLM+orchestration;Deterministic+evals+%C2%B7+multi-agent+workflows;Open+to+freelance+missions)](https://git.io/typing-svg)
+- **Onepoint · AI Engineer stagiaire.** Je contribue au développement de Neo, une plateforme SaaS de workflows IA. Je travaille sur des composants réutilisables, des interfaces d’agents, le passage de contexte entre étapes, la persistance des résultats et la reprise après interruption. Je vérifie ces parcours en recette avec Playwright, les reçus d’exécution et les journaux côté serveur.
+- **Marius Web · fondateur et développeur web indépendant.** En parallèle, je crée des sites pour des clients, du cadrage et du design jusqu’à la mise en ligne. Je travaille aussi l’accessibilité, la performance et le référencement technique (SEO/GEO).
 
-[![Status](https://img.shields.io/badge/%F0%9F%9F%A2_Available_now_%2F_Disponible_maintenant-Open_to_missions-brightgreen?style=flat-square&logo=github)](https://www.linkedin.com/in/marius-yvard/)
+Cursus ingénieur aux **Arts et Métiers**, ancien officier de la Marine nationale et expérience de recherche appliquée en Python et machine learning.
 
-</div>
+## Compétences techniques
 
----
+| Domaine | Technologies et pratique |
+| --- | --- |
+| Développement d’interfaces | React, TypeScript, JavaScript, HTML et CSS. Composants partagés, design system, formulaires, navigation, responsive et accessibilité clavier. |
+| Backend et architecture | Node.js, Python, REST et OpenAPI. Séparation front/API, contrats d’entrée et de sortie, validation, gestion des erreurs et évolution de composants partagés. |
+| Données et sécurité applicative | PostgreSQL, PGlite et SQLite. Migrations, transactions, persistance par projet, sessions, permissions, isolation des accès, CSP et CSRF. |
+| IA appliquée et agents | Agent apps Python/React, Azure AI Foundry, Claude Code, Codex et MCP/FastMCP. Orchestration, sorties structurées, passage de contexte, validation humaine, reprise et évaluation. |
+| Tests, observabilité et livraison | Playwright, tests de contrat, d’intégration et de non-régression, GitLab CI, GitHub Actions, Git, Vercel et Docker. Traces d’exécution, journaux SQL et mesures de performance côté navigateur. |
+| Recherche appliquée | Python, NumPy et ObsPy. Traitement de données sismologiques et expérience de recherche en machine learning au IIIA-CSIC. |
+| Produit, web et accompagnement | Cadrage avec les utilisateurs, conception UX/UI, prototypage, formation aux outils de développement assisté par IA, SEO/GEO, données structurées et Core Web Vitals. |
 
-🇬🇧 I build reliable systems at the intersection of **data, automation, and AI agents**.
-Engineering background (Arts et Métiers) + former Navy Officer. Scientific rigor and operational discipline in every system I ship.
+## In English
 
-Currently open to **freelance missions** in Data Engineering, AI Automation, Agent Systems & OSINT. Paris or remote.
-
-🇫🇷 Je conçois des systèmes fiables à l'intersection des **données, de l'automatisation et des agents IA**.
-Formation d'ingénieur (Arts et Métiers) + ancien officier de Marine. Rigueur scientifique et discipline opérationnelle dans chaque système livré.
-
-Disponible pour des **missions freelance** en Data Engineering, Automatisation IA, Systèmes multi-agents & OSINT. Paris ou remote.
-
----
-
-## 🛠️ Stack — Outils
-
-**Languages & Runtimes**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB%2FOctave-0076A8?style=flat-square&logo=mathworks&logoColor=white)
-
-**AI / ML / Data**
-
-![Claude](https://img.shields.io/badge/Claude_API-CC785C?style=flat-square&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logoColor=white)
-![Gemma](https://img.shields.io/badge/Gemma-4285F4?style=flat-square&logo=google&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21F?style=flat-square&logo=huggingface&logoColor=black)
-![LanceDB](https://img.shields.io/badge/LanceDB-6C47FF?style=flat-square&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![ObsPy](https://img.shields.io/badge/ObsPy-2C5F8A?style=flat-square&logoColor=white)
-![NetworkX](https://img.shields.io/badge/NetworkX-FF6F61?style=flat-square&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-**Automation & Tooling**
-
-![Puppeteer](https://img.shields.io/badge/Puppeteer_Stealth-40B5A4?style=flat-square&logo=puppeteer&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP_%2F_FastMCP-CC785C?style=flat-square&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![ExcelJS](https://img.shields.io/badge/ExcelJS-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-## 🖥️ ./marius --help
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/MariusYvard/MariusYvard/main/assets/terminal.svg" alt="./marius --help" width="100%"/>
-
-</div>
+I’m a **full-stack developer focused on AI platforms and agent workflows**, based in Paris. At Onepoint, I contribute to Neo as an AI engineering intern, working on product interfaces, API integrations, persistent workflows and end-to-end testing. I also run Marius Web, where I design, build and launch websites for clients.
 
 ---
 
 ## 📌 Featured Projects — Projets
 
-### 🌐 [NullToHero](https://github.com/MariusYvard/NullToHero) — Portable agent toolkit to build, audit and ship websites
+### 🌐 [NullToHero](https://github.com/MariusYvard/NullToHero) — Agent Skills pour créer et auditer des sites
 
-> 🇬🇧 v4.0 · 4 skills · 68 commands · 137 reference docs · 15 parallel audit sub-agents
-> 🇫🇷 v4.0 · 4 skills · 68 commandes · 137 docs de référence · 15 sous-agents d'audit parallèles
+Je développe une boîte à outils pour Claude Code, Codex, Kimi et Hermes. Elle couvre le design, le SEO/GEO, l’accessibilité et la performance, avec des contrôles reproductibles et une démarche de validation mobile.
 
-Agent Skills toolkit that gives Claude Code, OpenAI Codex, Kimi and Hermes the workflows and deterministic checks of a senior web team. Its `/audit` orchestrator runs 15 specialists in parallel and merges their findings into one site-health score and prioritized action plan. Covers production UI, WCAG 2.2, Core Web Vitals, SEO/GEO, Schema.org, code quality and a three-layer mobile validation protocol that never presents desktop WebKit as Safari iOS.
+*Portable web design and audit toolkit with reproducible checks for accessibility, performance, search visibility and mobile behaviour.*
 
-*Boîte à outils Agent Skills qui fournit à Claude Code, OpenAI Codex, Kimi et Hermes les méthodes et contrôles déterministes d'une équipe web senior. Son orchestrateur `/audit` lance 15 spécialistes en parallèle puis fusionne leurs résultats en un score de santé et un plan d'action priorisé. Couvre l'UI de production, WCAG 2.2, les Core Web Vitals, le SEO/GEO, Schema.org, la qualité du code et un protocole mobile à trois niveaux qui ne présente jamais WebKit desktop comme Safari iOS.*
-
-`Agent Skills` · `Claude Code` · `OpenAI Codex` · `Kimi` · `Hermes Agent` · `Playwright` · `Multi-Agent`
+`Agent Skills` · `Claude Code` · `OpenAI Codex` · `Playwright` · `WCAG` · `Core Web Vitals`
 
 ---
 
@@ -183,6 +133,3 @@ ASCILINE converts video into text or colored-block frames for terminals and brow
 | 💼 LinkedIn | [marius-yvard](https://www.linkedin.com/in/marius-yvard/) |
 | 🌐 Portfolio | [mariusweb.fr](https://mariusweb.fr/) |
 | 📧 Email | [mariusyvard72@gmail.com](mailto:mariusyvard72@gmail.com) |
-
-> 🇬🇧 *Open to freelance missions — Data, AI & Agent Systems — Paris or remote — **Available now***
-> 🇫🇷 *Disponible pour missions freelance — Data, IA & Systèmes multi-agents — Paris ou remote — **Disponible maintenant***
