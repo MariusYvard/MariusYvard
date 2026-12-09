@@ -104,10 +104,10 @@
 <rect x="28" y="158" width="430" height="1" fill="url(#divider)" style="animation:fadeIn .8s .35s both"/>
 
 <!-- Subtitle -->
-<text class="t sub" x="28" y="182">AI &amp; Agent Systems Engineer · Data Scientist · Freelance</text>
+<text class="t sub" x="28" y="182">Full-stack Developer · AI Platforms &amp; Agent Systems</text>
 
 <!-- Tagline -->
-<text class="t tag" x="28" y="204">// Former Navy Officer · Arts et Métiers · Paris or remote</text>
+<text class="t tag" x="28" y="204">// Onepoint · Marius Web · Arts et Métiers</text>
 
 <!-- Cursor -->
 <text class="t cursor" x="28" y="230">▋</text>
@@ -116,11 +116,11 @@
 <g style="animation:fadeIn 1s .8s both">
   <rect x="662" y="18" width="148" height="24" rx="4" fill="#1f2937" stroke="#3fb950" stroke-width=".8"/>
   <circle class="dot" cx="676" cy="30" r="4" fill="#3fb950"/>
-  <text class="t" x="686" y="34" font-size="11" fill="#3fb950">AVAILABLE NOW</text>
+  <text class="t" x="686" y="34" font-size="11" fill="#3fb950">AI PLATFORMS</text>
 </g>
 
 <!-- Version tag (top right, below badge) -->
-<text class="t" x="695" y="58" font-size="10" fill="#6e7681" style="animation:fadeIn 1s 1s both">Paris · Remote</text>
+<text class="t" x="695" y="58" font-size="10" fill="#6e7681" style="animation:fadeIn 1s 1s both">Paris, France</text>
 
 </g><!-- end clip -->
 
