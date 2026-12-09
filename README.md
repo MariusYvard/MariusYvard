@@ -1,7 +1,13 @@
+<img src="https://raw.githubusercontent.com/MariusYvard/MariusYvard/821be29aab49ce9b2de67da25af1749bfa220e23/assets/header.svg" alt="Marius Yvard · Full-stack Developer" width="100%" />
+
 # Marius Yvard
 
 **Développeur full-stack · Plateformes SaaS IA et systèmes agentiques**  
 Paris, France · [Marius Web](https://mariusweb.fr/) · [Portfolio](https://mariusweb.fr/parcours/) · [LinkedIn](https://www.linkedin.com/in/marius-yvard/)
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;duration=3000&amp;pause=500&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Full-stack%20development;AI%20platforms%20%C2%B7%20Agent%20workflows;Onepoint%20%C2%B7%20Marius%20Web" alt="Full-stack development · AI platforms · Agent workflows" />
+</div>
 
 Je développe des interfaces, des API et des workflows IA. J’aime pouvoir suivre un résultat de bout en bout : comprendre d’où viennent les données, tester ce qui se passe en cas d’erreur et permettre à l’utilisateur de reprendre son travail.
 
